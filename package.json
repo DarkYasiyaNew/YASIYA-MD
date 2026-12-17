@@ -76,7 +76,7 @@
         "ruhend-scraper": "^9.0.1",
         "seedr": "latest",
         "sequelize": "6.37.4",
-        "shadowx-fbdl": "^1.1.0",
+        "shadowx-fbdl": "latest",
         "sharp": "^0.33.3",
         "systeminformation": "^5.21.11",
         "tempmail.lol": "^4.4.0",
